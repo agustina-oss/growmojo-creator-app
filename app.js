@@ -1,5 +1,5 @@
 // Si cambia la implementación del script, actualizar solo este ID.
-const DEPLOYMENT_ID = 'AKfycbyMHwDGHOeWiFLl6jzlTDmovQXlqT2anjXf8_r2Eb60FuK04s2YJ-kh90g_VykpxAxD';
+const DEPLOYMENT_ID = 'AKfycbzLIzCDyiyVkwz_7kMwdkV34V1uGMSe8GBYwUZdzt6ewSQzURBjPgjUEOh0YU01Kmay';
 const BASE = 'https://script.google.com/macros/s/' + DEPLOYMENT_ID + '/exec';
 const es = (navigator.language || 'es').toLowerCase().startsWith('es');
 const frame = document.getElementById('portal');

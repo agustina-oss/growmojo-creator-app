@@ -1,0 +1,16 @@
+<script>
+// Pegar antes de </body> en cada página HTML del portal.
+// Dentro de la app, abre los enlaces del portal sin salir de ella.
+// En el navegador normal no cambia nada.
+(function () {
+  var APP = 'https://agustina-oss.github.io';
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a || a.href.indexOf('https://script.google.com/') !== 0) return;
+    var o = window.location.ancestorOrigins;
+    if (!o || o[o.length - 1] !== APP) return;
+    e.preventDefault();
+    window.top.postMessage({ type: 'growmojo:navigate', url: a.href }, APP);
+  }, true);
+})();
+</script>

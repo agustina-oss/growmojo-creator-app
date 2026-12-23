@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GrowMojo</title>
+<meta name="description" content="GrowMojo Creator Portal">
+<meta name="theme-color" content="#000000">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="GrowMojo">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+html,body{margin:0;height:100%;background:#000;color:#fff;font-family:system-ui,sans-serif;overflow:hidden}
+#portal{position:fixed;top:env(safe-area-inset-top);left:0;width:100%;height:calc(100% - env(safe-area-inset-top) - env(safe-area-inset-bottom));border:0;background:#000}
+#msg{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#000;text-align:center;padding:24px;z-index:2}
+#msg[hidden]{display:none}
+#msg img{width:96px;height:96px;border-radius:22px}
+button{font:inherit;font-weight:700;color:#fff;background:#e0163f;border:0;border-radius:12px;padding:14px 24px}
+button[hidden]{display:none}
+</style>
+</head>
+<body>
+<iframe id="portal" title="GrowMojo Creator Portal" allow="clipboard-write; fullscreen; autoplay"></iframe>
+<div id="msg" role="status"><img src="icon-192.png" alt=""><span id="txt"></span><button id="retry" hidden></button></div>
+<script src="app.js"></script>
+</body>
+</html>
